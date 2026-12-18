@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+
+# Uploaded files (keep uploads directory in Git)
+backend/uploads/*
+!backend/uploads/.gitkeep
